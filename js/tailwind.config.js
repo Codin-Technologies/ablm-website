@@ -1,0 +1,1 @@
+tailwind.config={theme:{extend:{colors:{bg:'var(--bg)',fg:'var(--fg)',mut:'var(--mut)',card:'var(--card)',line:'var(--line)',brand:'var(--brand)',gold:'var(--gold)',navy:'var(--navy)'},fontFamily:{head:['Georgia','Cambria','serif'],body:['system-ui','Segoe UI','Calibri','sans-serif']}}}}
